@@ -1,5 +1,5 @@
 {
-  "updated": "Tue Dec 1, 2026, 2:30 PM EST",
+  "updated": "Tue Dec 1, 2026, 6:45 PM EST",
   "runs": [
     {
       "date": "2026-12-04",
@@ -17,6 +17,23 @@
       "riders_maybe": [],
       "riders_note": null,
       "subject": "[Pines Winter Ferry] Friday 12/4 - 12 Noon departing Pines to Sayville Ferry terminal"
+    },
+    {
+      "date": "2026-12-04",
+      "day": "Fri, Dec 4",
+      "time": "After 6:00 PM",
+      "route": "Sayville → Pines",
+      "status": "gauging",
+      "organizer": "Chris Allmann",
+      "departure": "Sayville",
+      "provider": "Sayville Ferry",
+      "departure_note": null,
+      "connection": null,
+      "notes": "Gauging interest in a special from Sayville to the Pines on Friday night (Dec 4 after 6pm) or Saturday morning (Dec 5 around 7am).",
+      "riders_yes": [],
+      "riders_maybe": [],
+      "riders_note": null,
+      "subject": "[Pines Winter Ferry] Friday Night or Saturday Morning Special?"
     },
     {
       "date": "2026-12-06",
