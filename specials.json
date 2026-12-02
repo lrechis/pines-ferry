@@ -1,5 +1,5 @@
 {
-  "updated": "Tue Dec 1, 2026, 6:45 PM EST",
+  "updated": "Wed Dec 2, 2026, 12:15 AM EST",
   "runs": [
     {
       "date": "2026-12-04",
@@ -504,26 +504,6 @@
         "DJ Mike Borowski"
       ],
       "riders_maybe": [],
-      "riders_note": null
-    },
-    {
-      "date": "2026-11-01",
-      "day": "Sun, Nov 1",
-      "time": "7:30 PM",
-      "route": "→ Pines",
-      "status": "gauging",
-      "organizer": "Jesse Halpern-Robinson",
-      "departure": null,
-      "provider": null,
-      "departure_note": null,
-      "connection": null,
-      "detail": null,
-      "riders_yes": [],
-      "riders_maybe": [
-        "Matthew Herzfeld",
-        "Tom Wolffers",
-        "Philip Carroll"
-      ],
       "riders_note": null
     }
   ],
