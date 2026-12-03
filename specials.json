@@ -1,5 +1,5 @@
 {
-  "updated": "Thu Dec 3, 2026, 1:15 AM EST",
+  "updated": "Thu Dec 3, 2026, 6:15 PM EST",
   "runs": [
     {
       "date": "2026-12-04",
@@ -31,7 +31,9 @@
       "connection": null,
       "notes": "Gauging interest in a special from Sayville to the Pines on Friday night (Dec 4 after 6pm) or Saturday morning (Dec 5 around 7am).",
       "riders_yes": [],
-      "riders_maybe": [],
+      "riders_maybe": [
+        "Bridget Bauer"
+      ],
       "riders_note": null,
       "subject": "[Pines Winter Ferry] Friday Night or Saturday Morning Special?"
     },
