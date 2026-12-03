@@ -1,5 +1,5 @@
 {
-  "updated": "Wed Dec 2, 2026, 12:15 AM EST",
+  "updated": "Thu Dec 3, 2026, 1:15 AM EST",
   "runs": [
     {
       "date": "2026-12-04",
@@ -487,24 +487,6 @@
       "riders_yes": [],
       "riders_maybe": [],
       "riders_note": "Sign-ups are collected through the FIPPOA headcount form, not by email, so rider names aren't listed here."
-    },
-    {
-      "date": "2026-11-02",
-      "day": "Mon, Nov 2",
-      "time": "1:00 PM",
-      "route": "Sayville → Pines",
-      "status": "confirmed",
-      "organizer": "Glenn Rice",
-      "departure": "Sayville",
-      "provider": "Sayville Ferry",
-      "departure_note": null,
-      "connection": null,
-      "detail": null,
-      "riders_yes": [
-        "DJ Mike Borowski"
-      ],
-      "riders_maybe": [],
-      "riders_note": null
     }
   ],
   "booked_total": 245,
