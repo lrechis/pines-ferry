@@ -1,5 +1,5 @@
 {
-  "updated": "Thu Dec 3, 2026, 6:15 PM EST",
+  "updated": "Fri Dec 4, 2026, 12:15 AM EST",
   "runs": [
     {
       "date": "2026-12-04",
@@ -457,38 +457,6 @@
       "riders_yes": [],
       "riders_maybe": [],
       "riders_note": null
-    },
-    {
-      "date": "2026-11-03",
-      "day": "Tue, Nov 3",
-      "time": "1:05 PM",
-      "route": "Ocean Bay Park → Pines",
-      "status": "confirmed",
-      "organizer": "Chris Mai (FIPPOA)",
-      "departure": null,
-      "provider": null,
-      "departure_note": "Lateral service between Fire Island communities — not a mainland run.",
-      "connection": "Return leg of the Election Day lateral service; sign up via the headcount form at fippoa.org/election-day-lateral-service",
-      "detail": null,
-      "riders_yes": [],
-      "riders_maybe": [],
-      "riders_note": "Sign-ups are collected through the FIPPOA headcount form, not by email, so rider names aren't listed here."
-    },
-    {
-      "date": "2026-11-03",
-      "day": "Tue, Nov 3",
-      "time": "11:30 AM",
-      "route": "Pines → Ocean Bay Park",
-      "status": "confirmed",
-      "organizer": "Chris Mai (FIPPOA)",
-      "departure": null,
-      "provider": null,
-      "departure_note": "Lateral service between Fire Island communities — not a mainland run.",
-      "connection": "Arrives Ocean Bay Park by 11:50 AM; riders sign up via the headcount form at fippoa.org/election-day-lateral-service",
-      "detail": null,
-      "riders_yes": [],
-      "riders_maybe": [],
-      "riders_note": "Sign-ups are collected through the FIPPOA headcount form, not by email, so rider names aren't listed here."
     }
   ],
   "booked_total": 245,
