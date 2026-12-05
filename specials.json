@@ -1,5 +1,5 @@
 {
-  "updated": "Fri Dec 4, 2026, 5:15 PM EST",
+  "updated": "Sat Dec 5, 2026, 12:45 AM EST",
   "runs": [
     {
       "date": "2026-12-06",
@@ -420,22 +420,6 @@
       "riders_maybe": [
         "Scott Kolb"
       ],
-      "riders_note": null
-    },
-    {
-      "date": "2026-11-04",
-      "day": "Wed, Nov 4",
-      "time": "1:30 PM",
-      "route": "Pines → Sayville",
-      "status": "confirmed",
-      "organizer": "Rick Weber",
-      "departure": null,
-      "provider": null,
-      "departure_note": null,
-      "connection": null,
-      "detail": null,
-      "riders_yes": [],
-      "riders_maybe": [],
       "riders_note": null
     }
   ],
