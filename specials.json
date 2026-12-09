@@ -1,5 +1,5 @@
 {
-  "updated": "Mon Dec 7, 2026, 12:15 AM EST",
+  "updated": "Wed Dec 9, 2026, 3:47 AM EST",
   "runs": [
     {
       "date": "2026-12-11",
@@ -14,7 +14,9 @@
       "connection": null,
       "notes": "Gauging interest in a mid to late morning ferry on Friday from Sayville to the Pines.",
       "riders_yes": [],
-      "riders_maybe": [],
+      "riders_maybe": [
+        "Marco Lau"
+      ],
       "riders_note": "Organizer will probably have a few folks in his party.",
       "subject": "[Pines Winter Ferry] Gauging Interest - Friday 12/11 - 10am (ish) departing mainland"
     }
