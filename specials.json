@@ -1,6 +1,23 @@
 {
-  "updated": "Wed Dec 9, 2026, 8:17 AM EST",
+  "updated": "Wed Dec 9, 2026, 3:17 PM EST",
   "runs": [
+    {
+      "date": "2026-12-09",
+      "day": "Wed, Dec 9",
+      "time": "3:40 PM",
+      "route": "Sayville → Pines",
+      "status": "confirmed",
+      "organizer": "Clarke Sondermann",
+      "departure": "Sayville",
+      "provider": "Sayville Ferry",
+      "departure_note": null,
+      "connection": null,
+      "notes": "Missed my train, taking a special Sayville-Pines around 3:40pm today, in an hour or so. Sending here on the off-off-off-chance anyone else is in the same position!",
+      "riders_yes": [],
+      "riders_maybe": [],
+      "riders_note": null,
+      "subject": "[Pines Winter Ferry] Last minute special TODAY 12/9"
+    },
     {
       "date": "2026-12-11",
       "day": "Fri, Dec 11",
