@@ -1,26 +1,6 @@
 {
-  "updated": "Wed Dec 9, 2026, 5:45 PM EST",
-  "runs": [
-    {
-      "date": "2026-12-11",
-      "day": "Fri, Dec 11",
-      "time": "10:00 AM ish",
-      "route": "Sayville → Pines",
-      "status": "gauging",
-      "organizer": "Matthew Herzfeld",
-      "departure": "Sayville",
-      "provider": "Sayville Ferry",
-      "departure_note": null,
-      "connection": null,
-      "notes": "Gauging interest in a mid to late morning ferry on Friday from Sayville to the Pines. Organizer is aiming for a 10:15 AM departure; check in tomorrow (Dec 10) to confirm.",
-      "riders_yes": [],
-      "riders_maybe": [
-        "Marco Lau"
-      ],
-      "riders_note": "Organizer will probably have a few folks in his party.",
-      "subject": "[Pines Winter Ferry] Gauging Interest - Friday 12/11 - 10am (ish) departing mainland"
-    }
-  ],
+  "updated": "Thu Dec 10, 2026, 3:48 PM EST",
+  "runs": [],
   "history": [
     {
       "date": "2026-12-09",
