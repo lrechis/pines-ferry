@@ -1,5 +1,5 @@
 {
-  "updated": "Thu Dec 10, 2026, 3:48 PM EST",
+  "updated": "Fri Dec 11, 2026, 12:16 AM EST",
   "runs": [],
   "history": [
     {
@@ -327,22 +327,6 @@
       "organizer": "Michael Giordano",
       "departure": "Sayville",
       "provider": "Sayville Ferry",
-      "departure_note": null,
-      "connection": null,
-      "detail": null,
-      "riders_yes": [],
-      "riders_maybe": [],
-      "riders_note": null
-    },
-    {
-      "date": "2026-11-10",
-      "day": "Tue, Nov 10",
-      "time": "10 or 10:30 AM",
-      "route": "Direction not stated",
-      "status": "gauging",
-      "organizer": "Michael Giordano",
-      "departure": null,
-      "provider": null,
       "departure_note": null,
       "connection": null,
       "detail": null,
