@@ -1,5 +1,5 @@
 {
- "updated": "Fri Dec 11, 2026, 8:15 PM EST",
+ "updated": "Sat Dec 12, 2026, 12:15 AM EST",
  "runs": [],
  "history": [
   {
@@ -325,22 +325,6 @@
    "route": "Sayville → Pines",
    "status": "confirmed",
    "organizer": "Carlos Ruisanchez",
-   "departure": "Sayville",
-   "provider": "Sayville Ferry",
-   "departure_note": null,
-   "connection": null,
-   "detail": null,
-   "riders_yes": [],
-   "riders_maybe": [],
-   "riders_note": null
-  },
-  {
-   "date": "2026-11-11",
-   "day": "Wed, Nov 11",
-   "time": "10:00 AM",
-   "route": "Sayville → Pines",
-   "status": "gauging",
-   "organizer": "Michael Giordano",
    "departure": "Sayville",
    "provider": "Sayville Ferry",
    "departure_note": null,
