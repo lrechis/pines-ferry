@@ -1,6 +1,23 @@
 {
- "updated": "Tue Dec 15, 2026, 3:15 PM EST",
+ "updated": "Tue Dec 15, 2026, 4:15 PM EST",
  "runs": [
+  {
+   "date": "2026-12-21",
+   "day": "Mon, Dec 21",
+   "time": "11:00 AM ish",
+   "route": "Sayville → Pines",
+   "status": "gauging",
+   "organizer": "DJ Mike Borowski",
+   "departure": "Sayville",
+   "provider": "Sayville Ferry",
+   "departure_note": null,
+   "connection": null,
+   "notes": "DJ Mike has talked to them about a boat leaving Sayville for the Pines around 11 AM on Monday Dec 21; final confirmation still to come.",
+   "riders_yes": [],
+   "riders_maybe": [],
+   "riders_note": null,
+   "subject": "[Pines Winter Ferry] Special Monday 21 or Tuesday 22"
+  },
   {
    "date": "2026-12-21",
    "day": "Mon, Dec 21",
