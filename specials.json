@@ -1,5 +1,5 @@
 {
- "updated": "Wed Dec 16, 2026, 11:45 AM EST",
+ "updated": "Wed Dec 16, 2026, 12:45 PM EST",
  "runs": [
   {
    "date": "2026-12-21",
@@ -34,8 +34,10 @@
    "connection": null,
    "notes": "Gauging interest for either Monday Dec 21 or Tuesday Dec 22, around 4 PM, Pines to Sayville — date not yet settled.",
    "riders_yes": [],
-   "riders_maybe": [],
-   "riders_note": null,
+   "riders_maybe": [
+    "Peter Schwartz"
+   ],
+   "riders_note": "Peter Schwartz and his husband might be interested.",
    "subject": "[Pines Winter Ferry] Special Monday 21 or Tuesday 22"
   }
  ],
