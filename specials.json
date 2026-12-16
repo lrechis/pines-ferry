@@ -1,18 +1,18 @@
 {
- "updated": "Wed Dec 16, 2026, 12:15 AM EST",
+ "updated": "Wed Dec 16, 2026, 11:45 AM EST",
  "runs": [
   {
    "date": "2026-12-21",
    "day": "Mon, Dec 21",
-   "time": "11:00 AM ish",
+   "time": "11:00 AM",
    "route": "Sayville → Pines",
-   "status": "gauging",
+   "status": "confirmed",
    "organizer": "DJ Mike Borowski",
    "departure": "Sayville",
    "provider": "Sayville Ferry",
    "departure_note": null,
    "connection": null,
-   "notes": "DJ Mike has talked to them about a boat leaving Sayville for the Pines around 11 AM on Monday Dec 21; he says he'll confirm with them tomorrow (Wed Dec 16).",
+   "notes": "DJ Mike confirmed Wed Dec 16: the special from Sayville to the Pines on Monday Dec 21 at 11 AM is booked.",
    "riders_yes": [],
    "riders_maybe": [
     "Robert Anderson",
