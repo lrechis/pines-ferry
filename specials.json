@@ -1,5 +1,5 @@
 {
- "updated": "Fri Dec 18, 2026, 2:46 PM EST",
+ "updated": "Fri Dec 18, 2026, 3:47 PM EST",
  "runs": [
   {
    "date": "2026-12-21",
@@ -32,13 +32,13 @@
    "provider": "Sayville Ferry",
    "departure_note": null,
    "connection": null,
-   "notes": "Roberto confirmed Tue Dec 22 at 4:00 PM on Dec 18: 'We are still planing on it! Tuesday at 4 pm' — date settled from Mon Dec 21 / Tue Dec 22 to Tuesday. Peter Schwartz agreed to Tuesday 4 PM and Emrah Akyildiz (with Brad) said they would like to join. Ted Karagannis had said yes to Monday only, so he is now Maybe for Tuesday. Roberto confirmed Dec 18: 'BTW, booking is confirmed with SFS' — booked with Sayville Ferry.",
+   "notes": "Roberto confirmed Tue Dec 22 at 4:00 PM on Dec 18: 'We are still planing on it! Tuesday at 4 pm' — date settled from Mon Dec 21 / Tue Dec 22 to Tuesday. Peter Schwartz agreed to Tuesday 4 PM and Emrah Akyildiz (with Brad) said they would like to join. Ted Karagannis had said yes to Monday only, so he is now Maybe for Tuesday. Roberto confirmed Dec 18: 'BTW, booking is confirmed with SFS' — booked with Sayville Ferry. Stephen Tan (Dec 18): Monday 4 PM if it is still going, otherwise Tuesday will work too — moved to Yes for the booked Tuesday run. Roberto confirmed Dec 18 the group is doing Tuesday at 4.",
    "riders_yes": [
     "Peter Schwartz",
-    "Emrah Akyildiz"
+    "Emrah Akyildiz",
+    "Stephen Tan"
    ],
    "riders_maybe": [
-    "Stephen Tan",
     "Ted Karagannis"
    ],
    "riders_note": "Peter Schwartz is joining with his husband; Emrah Akyildiz is joining with Brad. Ted Karagannis had said yes to Monday at 4:00 — Tuesday availability unconfirmed.",
