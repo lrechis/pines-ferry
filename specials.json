@@ -1,5 +1,5 @@
 {
- "updated": "Sat Dec 19, 2026, 2:46 PM EST",
+ "updated": "Sat Dec 19, 2026, 3:19 PM EST",
  "runs": [
   {
    "date": "2026-12-21",
@@ -29,12 +29,12 @@
    "provider": "Sayville Ferry",
    "departure_note": null,
    "connection": null,
-   "notes": "DJ Mike confirmed Wed Dec 16: the special from Sayville to the Pines on Monday Dec 21 at 11 AM is booked.",
-   "riders_yes": [],
-   "riders_maybe": [
+   "notes": "DJ Mike confirmed Wed Dec 16: the special from Sayville to the Pines on Monday Dec 21 at 11 AM is booked. Robert Anderson & John Schaub confirmed Dec 19: 'Count me in' (2 people).",
+   "riders_yes": [
     "Robert Anderson",
     "John Schaub"
    ],
+   "riders_maybe": [],
    "riders_note": null,
    "subject": "[Pines Winter Ferry] Special Monday 21 or Tuesday 22"
   },
