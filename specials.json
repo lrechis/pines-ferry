@@ -1,5 +1,5 @@
 {
- "updated": "Sat Dec 19, 2026, 6:43 PM EST",
+ "updated": "Sun Dec 20, 2026, 12:45 AM EST",
  "runs": [
   {
    "date": "2026-12-21",
@@ -353,24 +353,6 @@
    ],
    "riders_maybe": [],
    "riders_note": "Organizer's group is 5 people."
-  },
-  {
-   "date": "2026-11-19",
-   "day": "Thu, Nov 19",
-   "time": "8:15 PM",
-   "route": "Blue Point → Pines",
-   "status": "confirmed",
-   "organizer": "Tim Douglas",
-   "departure": "Blue Point",
-   "provider": "H2O Limo",
-   "departure_note": null,
-   "connection": "6:17 PM Grand Central train to Patchogue (arrives 8:00 PM); 6:28 PM Penn train transfers to it; Uber from Patchogue to 1 Curtis Rd, Blue Point (5-10 min)",
-   "detail": null,
-   "riders_yes": [
-    "Michael Walsh"
-   ],
-   "riders_maybe": [],
-   "riders_note": null
   }
  ],
  "booked_total": 248,
