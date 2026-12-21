@@ -1,23 +1,6 @@
 {
- "updated": "Mon Dec 21, 2026, 1:17 AM EST",
+ "updated": "Mon Dec 21, 2026, 9:15 AM EST",
  "runs": [
-  {
-   "date": "2026-12-21",
-   "day": "Mon, Dec 21",
-   "time": "7:00 AM",
-   "route": "Sayville → Pines",
-   "status": "confirmed",
-   "organizer": "Kenny R",
-   "departure": "Sayville",
-   "provider": "Sayville Ferry",
-   "departure_note": null,
-   "connection": null,
-   "notes": "Kenny booked a special boat (posted by Bree Bauer Dec 19): Sayville to the Pines at 7:00 AM and returning Pines to Sayville at 4:00 PM on Mon Dec 21, Tue Dec 22 and Wed Dec 23. Feel free to join. Bree Bauer Dec 19: 6 people confirmed for the special boat; rate depends on number of people. Bree Bauer clarified Dec 19 (5:34 PM, delivered): Organizer is Kenny R (Ken Ruzicka) — not Ken Stein of Sayville Ferry. Ken Ruzicka scheduled a special ferry for his workers; regular special boat times Monday, Tuesday and Wednesday.",
-   "riders_yes": [],
-   "riders_maybe": [],
-   "riders_note": "6 people confirmed, per Bree Bauer Dec 19.",
-   "subject": "[Pines Winter Ferry] Dec 21, 22, and 23 - Monday, Tuesday, and Wednesday - work boat"
-  },
   {
    "date": "2026-12-21",
    "day": "Mon, Dec 21",
@@ -148,6 +131,22 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-21",
+   "day": "Mon, Dec 21",
+   "time": "7:00 AM",
+   "route": "Sayville → Pines",
+   "status": "confirmed",
+   "organizer": "Kenny R",
+   "departure": "Sayville",
+   "provider": "Sayville Ferry",
+   "departure_note": null,
+   "connection": null,
+   "detail": null,
+   "riders_yes": [],
+   "riders_maybe": [],
+   "riders_note": "6 people confirmed, per Bree Bauer Dec 19."
+  },
   {
    "date": "2026-12-11",
    "day": "Fri, Dec 11",
@@ -316,6 +315,6 @@
    "riders_note": null
   }
  ],
- "booked_total": 248,
+ "booked_total": 249,
  "booked_since": "2020-12-24"
 }
