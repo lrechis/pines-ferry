@@ -1,5 +1,5 @@
 {
- "updated": "Mon Dec 21, 2026, 1:15 PM EST",
+ "updated": "Mon Dec 21, 2026, 2:19 PM EST",
  "runs": [
   {
    "date": "2026-12-21",
@@ -69,8 +69,10 @@
    "provider": "Sayville Ferry",
    "departure_note": null,
    "connection": null,
-   "notes": "Kenny booked a special boat (posted by Bree Bauer Dec 19): Sayville to the Pines at 7:00 AM and returning Pines to Sayville at 4:00 PM on Mon Dec 21, Tue Dec 22 and Wed Dec 23. Feel free to join. Bree Bauer Dec 19: 6 people confirmed for the special boat; rate depends on number of people. Bree Bauer clarified Dec 19 (5:34 PM, delivered): Organizer is Kenny R (Ken Ruzicka) — not Ken Stein of Sayville Ferry. Ken Ruzicka scheduled a special ferry for his workers; regular special boat times Monday, Tuesday and Wednesday.",
-   "riders_yes": [],
+   "notes": "Kenny booked a special boat (posted by Bree Bauer Dec 19): Sayville to the Pines at 7:00 AM and returning Pines to Sayville at 4:00 PM on Mon Dec 21, Tue Dec 22 and Wed Dec 23. Feel free to join. Bree Bauer Dec 19: 6 people confirmed for the special boat; rate depends on number of people. Bree Bauer clarified Dec 19 (5:34 PM, delivered): Organizer is Kenny R (Ken Ruzicka) — not Ken Stein of Sayville Ferry. Ken Ruzicka scheduled a special ferry for his workers; regular special boat times Monday, Tuesday and Wednesday. Craig Linden replied Dec 21 (held for moderation; read from the Groups queue and auto-approved by Muse under Lee's Nov 2 standing rule, then delivered Dec 21): 'I would like to join a special tomorrow Tuesday 22 December at 4 PM from the Pines to Sayville. I see two listed, one with Roberto Santibanez as the contact and the other Kenny R. Are those being consolidated? I do not know the emails for either of them.' — Craig added as a Yes rider on this Kenny R Tue Dec 22, 4:00 PM run (the thread he replied in); his consolidation question is noted, no consolidation has been stated.",
+   "riders_yes": [
+    "Craig Linden"
+   ],
    "riders_maybe": [],
    "riders_note": "6 people confirmed, per Bree Bauer Dec 19.",
    "subject": "[Pines Winter Ferry] Dec 21, 22, and 23 - Monday, Tuesday, and Wednesday - work boat"
