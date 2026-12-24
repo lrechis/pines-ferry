@@ -1,5 +1,5 @@
 {
- "updated": "Thu Dec 24, 2026, 12:17 PM EST",
+ "updated": "Thu Dec 24, 2026, 4:16 PM EST",
  "runs": [
   {
    "date": "2026-12-28",
@@ -19,6 +19,23 @@
    ],
    "riders_note": "Allison Barron is interested in a 2:00 PM departure, undecided pending Monday weather (traveling with 2 cats).",
    "subject": "[Pines Winter Ferry] Potential special Monday 28 after noon Gauging interest"
+  },
+  {
+   "date": "2026-12-29",
+   "day": "Tue, Dec 29",
+   "time": "12 or 1 PM",
+   "route": "Sayville → Pines",
+   "status": "gauging",
+   "organizer": "Allan Baum",
+   "departure": "Sayville",
+   "provider": "Sayville Ferry",
+   "departure_note": null,
+   "connection": null,
+   "notes": "Allan Baum Dec 24: plans to book a special leaving Sayville around 12 or 1 PM on Tue Dec 29. Let him know if you are interested in joining and any preference on time.",
+   "riders_yes": [],
+   "riders_maybe": [],
+   "riders_note": null,
+   "subject": "[Pines Winter Ferry] Special for Tuesday, December 29th"
   },
   {
    "date": "2026-12-30",
