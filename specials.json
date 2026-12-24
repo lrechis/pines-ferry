@@ -1,5 +1,5 @@
 {
- "updated": "Thu Dec 24, 2026, 4:16 PM EST",
+ "updated": "Thu Dec 24, 2026, 5:15 PM EST",
  "runs": [
   {
    "date": "2026-12-28",
@@ -23,7 +23,7 @@
   {
    "date": "2026-12-29",
    "day": "Tue, Dec 29",
-   "time": "12 or 1 PM",
+   "time": "12:30 PM",
    "route": "Sayville → Pines",
    "status": "gauging",
    "organizer": "Allan Baum",
@@ -31,7 +31,7 @@
    "provider": "Sayville Ferry",
    "departure_note": null,
    "connection": null,
-   "notes": "Allan Baum Dec 24: plans to book a special leaving Sayville around 12 or 1 PM on Tue Dec 29. Let him know if you are interested in joining and any preference on time.",
+   "notes": "Allan Baum Dec 24: leaving Sayville at 12:30 PM on Tue Dec 29, returning from the Pines by 1:00 PM. Will call Sayville Ferry on Saturday to confirm. Roberto Santibanez is interested in the 1:00 PM return leg from the Pines (for a 1:40 train).",
    "riders_yes": [],
    "riders_maybe": [],
    "riders_note": null,
