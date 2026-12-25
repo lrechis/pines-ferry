@@ -1,5 +1,5 @@
 {
- "updated": "Fri Dec 25, 2026, 10:45 AM EST",
+ "updated": "Fri Dec 25, 2026, 12:45 PM EST",
  "runs": [
   {
    "date": "2026-12-28",
@@ -53,6 +53,23 @@
    "riders_maybe": [],
    "riders_note": "Organizer's group is 10 or so people.",
    "subject": "[Pines Winter Ferry] Dec 30th,  afternoon ferry"
+  },
+  {
+   "date": "2026-12-31",
+   "day": "Thu, Dec 31",
+   "time": "11:30 AM",
+   "route": "Sayville → Pines",
+   "status": "gauging",
+   "organizer": "Adam Thompson",
+   "departure": "Sayville",
+   "provider": "Sayville Ferry",
+   "departure_note": null,
+   "connection": null,
+   "notes": "Adam Thompson Dec 25: going to book a special to the Pines on Dec 31 at 11:30 AM; 3 already confirmed. Calling SFS on Saturday to book.",
+   "riders_yes": [],
+   "riders_maybe": [],
+   "riders_note": "Organizer's group is 3 people.",
+   "subject": "[Pines Winter Ferry] 31 Dec 11:30am to pines"
   }
  ],
  "history": [
