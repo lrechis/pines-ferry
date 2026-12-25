@@ -1,5 +1,5 @@
 {
- "updated": "Thu Dec 24, 2026, 5:15 PM EST",
+ "updated": "Fri Dec 25, 2026, 12:15 AM EST",
  "runs": [
   {
    "date": "2026-12-28",
@@ -292,25 +292,6 @@
    "detail": null,
    "riders_yes": [],
    "riders_maybe": [],
-   "riders_note": null
-  },
-  {
-   "date": "2026-11-24",
-   "day": "Tue, Nov 24",
-   "time": "9:15 PM",
-   "route": "→ Pines",
-   "status": "confirmed",
-   "organizer": "Robert Gray",
-   "departure": "Blue Point",
-   "provider": "H2O Limo",
-   "departure_note": null,
-   "connection": null,
-   "detail": null,
-   "riders_yes": [],
-   "riders_maybe": [
-    "Glenn Rice",
-    "Austin Allan"
-   ],
    "riders_note": null
   }
  ],
