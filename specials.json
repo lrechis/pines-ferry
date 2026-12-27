@@ -1,5 +1,5 @@
 {
- "updated": "Sun Dec 27, 2026, 1:45 PM EST",
+ "updated": "Sun Dec 27, 2026, 2:15 PM EST",
  "runs": [
   {
    "date": "2026-12-29",
@@ -31,10 +31,12 @@
    "provider": null,
    "departure_note": null,
    "connection": null,
-   "notes": "Vincent Petrarca Dec 27: looking to reserve a ferry for 12/30 at around 11:00 AM. Let me know if anyone else would be interested in that time.",
-   "riders_yes": [],
+   "notes": "Vincent Petrarca Dec 27: looking to reserve a ferry for 12/30 at around 11:00 AM. Emrah Akyildiz joined: 3 people for sure, 4th a maybe. Vincent replied Dec 27: 'That sounds great Emrah, I will book it.'",
+   "riders_yes": [
+    "Emrah Akyildiz"
+   ],
    "riders_maybe": [],
-   "riders_note": null,
+   "riders_note": "Emrah Akyildiz's group is 3 people for sure, with a 4th a maybe.",
    "subject": "[Pines Winter Ferry] Special  12/30"
   },
   {
