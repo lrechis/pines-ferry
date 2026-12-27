@@ -1,26 +1,6 @@
 {
- "updated": "Sun Dec 27, 2026, 11:45 AM EST",
+ "updated": "Sun Dec 27, 2026, 12:20 PM EST",
  "runs": [
-  {
-   "date": "2026-12-28",
-   "day": "Mon, Dec 28",
-   "time": "2, 3 or 4 PM",
-   "route": "Pines → Sayville",
-   "status": "gauging",
-   "organizer": "Roberto Santibanez",
-   "departure": null,
-   "provider": null,
-   "departure_note": null,
-   "connection": null,
-   "notes": "Roberto Santibanez Dec 24: gauging interest in a special from Pines to Sayville on Monday Dec 28 at 2, 3 or 4 PM. Any takers?",
-   "riders_yes": [],
-   "riders_maybe": [
-    "Allison Barron",
-    "Michael Mayberry"
-   ],
-   "riders_note": "Allison Barron is interested in a 2:00 PM departure, undecided pending Monday weather (traveling with 2 cats). Michael Mayberry is interested (no time preference stated). Craig Linden: friends likely visiting who would need to be back in the city for a 7 PM curtain; will stay in touch.",
-   "subject": "[Pines Winter Ferry] Potential special Monday 28 after noon Gauging interest"
-  },
   {
    "date": "2026-12-29",
    "day": "Tue, Dec 29",
