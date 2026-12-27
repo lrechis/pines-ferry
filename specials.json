@@ -1,5 +1,5 @@
 {
- "updated": "Sun Dec 27, 2026, 12:20 PM EST",
+ "updated": "Sun Dec 27, 2026, 1:45 PM EST",
  "runs": [
   {
    "date": "2026-12-29",
@@ -19,6 +19,23 @@
    "riders_maybe": [],
    "riders_note": "Brian Girard is 2 people. Two confirmed for each way, per Allan Baum Dec 27.",
    "subject": "[Pines Winter Ferry] Special for Tuesday, December 29th"
+  },
+  {
+   "date": "2026-12-30",
+   "day": "Wed, Dec 30",
+   "time": "11:00 AM",
+   "route": "Direction not stated",
+   "status": "gauging",
+   "organizer": "Vincent Petrarca",
+   "departure": null,
+   "provider": null,
+   "departure_note": null,
+   "connection": null,
+   "notes": "Vincent Petrarca Dec 27: looking to reserve a ferry for 12/30 at around 11:00 AM. Let me know if anyone else would be interested in that time.",
+   "riders_yes": [],
+   "riders_maybe": [],
+   "riders_note": null,
+   "subject": "[Pines Winter Ferry] Special  12/30"
   },
   {
    "date": "2026-12-30",
