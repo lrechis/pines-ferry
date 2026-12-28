@@ -1,5 +1,5 @@
 {
- "updated": "Mon Dec 28, 2026, 12:15 AM EST",
+ "updated": "Mon Dec 28, 2026, 9:45 AM EST",
  "runs": [
   {
    "date": "2026-12-29",
@@ -23,15 +23,15 @@
   {
    "date": "2026-12-30",
    "day": "Wed, Dec 30",
-   "time": "11:00 AM",
-   "route": "Direction not stated",
-   "status": "gauging",
+   "time": "10:45 AM",
+   "route": "Sayville → Pines",
+   "status": "confirmed",
    "organizer": "Vincent Petrarca",
-   "departure": null,
-   "provider": null,
+   "departure": "Sayville",
+   "provider": "Sayville Ferry",
    "departure_note": null,
    "connection": null,
-   "notes": "Vincent Petrarca Dec 27: looking to reserve a ferry for 12/30 at around 11:00 AM. Emrah Akyildiz joined: 3 people for sure, 4th a maybe. Vincent replied Dec 27: 'That sounds great Emrah, I will book it.'",
+   "notes": "Vincent Petrarca Dec 28: confirming I have booked ferry for Pines departing Sayville Wednesday, December 30th at 10:45AM. Let us know if you plan to join. Emrah Akyildiz joined: 3 people for sure, 4th a maybe.",
    "riders_yes": [
     "Emrah Akyildiz"
    ],
