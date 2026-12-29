@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 29, 2026, 2:15 PM EST",
+ "updated": "Tue Dec 29, 2026, 5:45 PM EST",
  "runs": [
   {
    "date": "2026-12-30",
@@ -72,23 +72,6 @@
    "riders_maybe": [],
    "riders_note": null,
    "subject": "[Pines Winter Ferry] Boats on Wednesday, Dec 30 -- 11:15am from Pines; 9:30pm to Pines"
-  },
-  {
-   "date": "2026-12-31",
-   "day": "Thu, Dec 31",
-   "time": "10:15 AM",
-   "route": "Sayville → Pines",
-   "status": "confirmed",
-   "organizer": "John Clifford (JC)",
-   "departure": "Sayville",
-   "provider": "Sayville Ferry",
-   "departure_note": null,
-   "connection": "LIRR train arriving Sayville at 9:59 AM",
-   "notes": "John Clifford (JC) Dec 27: gauging interest for a special Sayville to Pines on Thursday, December 31, at 10:15 AM, coinciding with the LIRR arriving Sayville at 9:59 AM. He will confirm with SFS with an approximate head count. Return Pines to Sayville around 10:30 AM also offered for anyone interested. John Clifford confirmed Dec 28: confirmed — this will work with trains arriving Sayville at 9:59 AM; let him know if interested in joining; return to Sayville around 10:30 AM.",
-   "riders_yes": [],
-   "riders_maybe": [],
-   "riders_note": "Organizer's group is 2 people.",
-   "subject": "[Pines Winter Ferry] Special new years eve day dec 31"
   },
   {
    "date": "2026-12-31",
