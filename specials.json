@@ -1,5 +1,5 @@
 {
- "updated": "Tue Dec 29, 2026, 5:45 PM EST",
+ "updated": "Wed Dec 30, 2026, 1:15 AM EST",
  "runs": [
   {
    "date": "2026-12-30",
@@ -306,22 +306,6 @@
    "organizer": "Rob Cordell",
    "departure": null,
    "provider": null,
-   "departure_note": null,
-   "connection": null,
-   "detail": null,
-   "riders_yes": [],
-   "riders_maybe": [],
-   "riders_note": null
-  },
-  {
-   "date": "2026-11-29",
-   "day": "Sun, Nov 29",
-   "time": "7:30 PM",
-   "route": "Blue Point → Pines",
-   "status": "confirmed",
-   "organizer": "Jesse Halpern",
-   "departure": "Blue Point",
-   "provider": "H2O Limo",
    "departure_note": null,
    "connection": null,
    "detail": null,
