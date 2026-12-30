@@ -1,23 +1,6 @@
 {
- "updated": "Wed Dec 30, 2026, 1:16 PM EST",
+ "updated": "Wed Dec 30, 2026, 3:15 PM EST",
  "runs": [
-  {
-   "date": "2026-12-30",
-   "day": "Wed, Dec 30",
-   "time": "1:00 PM",
-   "route": "Sayville → Pines",
-   "status": "gauging",
-   "organizer": "Brian Chalif",
-   "departure": "Sayville",
-   "provider": "Sayville Ferry",
-   "departure_note": null,
-   "connection": null,
-   "notes": "Brian Chalif Dec 21: we will be booking a ferry leaving Sayville to the Pines on Dec 30th in the afternoon (~1pm). Good sized group, 10 or so. Let him know if you're interested.",
-   "riders_yes": [],
-   "riders_maybe": [],
-   "riders_note": "Organizer's group is 10 or so people.",
-   "subject": "[Pines Winter Ferry] Dec 30th,  afternoon ferry"
-  },
   {
    "date": "2026-12-30",
    "day": "Wed, Dec 30",
@@ -75,6 +58,22 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-30",
+   "day": "Wed, Dec 30",
+   "time": "1:00 PM ish",
+   "route": "Sayville → Pines",
+   "status": "gauging",
+   "organizer": "Brian Chalif",
+   "departure": "Sayville",
+   "provider": "Sayville Ferry",
+   "departure_note": null,
+   "connection": null,
+   "detail": null,
+   "riders_yes": [],
+   "riders_maybe": [],
+   "riders_note": "Organizer's group is 10 or so people."
+  },
   {
    "date": "2026-12-30",
    "day": "Wed, Dec 30",
