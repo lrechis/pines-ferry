@@ -1,23 +1,6 @@
 {
- "updated": "Wed Dec 30, 2026, 12:45 PM EST",
+ "updated": "Wed Dec 30, 2026, 1:16 PM EST",
  "runs": [
-  {
-   "date": "2026-12-30",
-   "day": "Wed, Dec 30",
-   "time": "11:15 AM",
-   "route": "Pines → Blue Point",
-   "status": "confirmed",
-   "organizer": "Todd Anderson",
-   "departure": "Pines",
-   "provider": "H2O Limo",
-   "departure_note": null,
-   "connection": null,
-   "notes": "Todd Anderson Dec 28: scheduled two boats with H2O Limo on Wednesday, Dec 30. This boat: 11:15 AM from the Pines to Blue Point. He is on the island and has to go into the city that day — let him know if you want to join either boat in either direction. Contact: 859-494-1826.",
-   "riders_yes": [],
-   "riders_maybe": [],
-   "riders_note": null,
-   "subject": "[Pines Winter Ferry] Boats on Wednesday, Dec 30 -- 11:15am from Pines; 9:30pm to Pines"
-  },
   {
    "date": "2026-12-30",
    "day": "Wed, Dec 30",
@@ -92,6 +75,22 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-30",
+   "day": "Wed, Dec 30",
+   "time": "11:15 AM",
+   "route": "Pines → Blue Point",
+   "status": "confirmed",
+   "organizer": "Todd Anderson",
+   "departure": "Pines",
+   "provider": "H2O Limo",
+   "departure_note": null,
+   "connection": null,
+   "detail": null,
+   "riders_yes": [],
+   "riders_maybe": [],
+   "riders_note": null
+  },
   {
    "date": "2026-12-30",
    "day": "Wed, Dec 30",
@@ -317,6 +316,6 @@
    "riders_note": null
   }
  ],
- "booked_total": 257,
+ "booked_total": 258,
  "booked_since": "2020-12-24"
 }
