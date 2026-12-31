@@ -1,5 +1,5 @@
 {
- "updated": "Wed Dec 30, 2026, 3:15 PM EST",
+ "updated": "Wed Dec 30, 2026, 7:45 PM EST",
  "runs": [
   {
    "date": "2026-12-30",
@@ -29,12 +29,10 @@
    "provider": "Sayville Ferry",
    "departure_note": null,
    "connection": "LIRR train arriving Sayville at 10:55 AM",
-   "notes": "Adam Thompson Dec 25: going to book a special to the Pines on Dec 31 at 11:30 AM; 3 already confirmed. Calling SFS on Saturday to book. Adam Thompson Dec 29: his 11:30 AM boat meets a train arriving Sayville at 10:55 AM; he invited JC's group to join instead if willing to wait an hour. Adam Thompson confirmed Dec 30: 'We also have one booked at 11:30' — run is now booked/confirmed. Adam Gargani Dec 30: his guest Ken Zarrilli will join the 11:30 AM run.",
-   "riders_yes": [
-    "Ken Zarrilli"
-   ],
+   "notes": "Adam Thompson Dec 25: going to book a special to the Pines on Dec 31 at 11:30 AM; 3 already confirmed. Calling SFS on Saturday to book. Adam Thompson Dec 29: his 11:30 AM boat meets a train arriving Sayville at 10:55 AM; he invited JC's group to join instead if willing to wait an hour. Adam Thompson confirmed Dec 30: 'We also have one booked at 11:30' — run is now booked/confirmed. Adam Gargani Dec 30: his guest Ken Zarrilli will join the 11:30 AM run. Adam Gargani Dec 30: his guest Ken Zarrilli changed plans and will take the 3:30 PM boat instead — Ken removed from this run's Yes list.",
+   "riders_yes": [],
    "riders_maybe": [],
-   "riders_note": "Organizer's group is 3 people. Ken Zarrilli is a guest of Adam Gargani joining this run.",
+   "riders_note": "Organizer's group is 3 people.",
    "subject": "[Pines Winter Ferry] 31 Dec 11:30am to pines"
   },
   {
@@ -48,12 +46,15 @@
    "provider": "Sayville Ferry",
    "departure_note": null,
    "connection": null,
-   "notes": "Bob McGarity Dec 26: confirmed — special booked for 3:30 PM on New Year's Eve, Sayville to the Pines. Claudia Tropp replied Dec 30: Jim and I may be interested in the 3:30 tomorrow.",
-   "riders_yes": [],
+   "notes": "Bob McGarity Dec 26: confirmed — special booked for 3:30 PM on New Year's Eve, Sayville to the Pines. Claudia Tropp replied Dec 30: Jim and I may be interested in the 3:30 tomorrow. Eric Sawyer replied Dec 30: 'Can you add Kenny Zarilli and Eric Sawyer to the 3:30 special list?' — both added as Yes riders. Adam Gargani confirmed his guest Ken Zarrilli switched from the 11:30 AM run to this 3:30 PM run.",
+   "riders_yes": [
+    "Eric Sawyer",
+    "Ken Zarrilli"
+   ],
    "riders_maybe": [
     "Claudia Tropp"
    ],
-   "riders_note": "Claudia Tropp and Jim may be interested in joining.",
+   "riders_note": "Claudia Tropp and Jim may be interested in joining. Ken Zarrilli (Adam Gargani's guest) switched from the 11:30 AM run to this 3:30 PM run.",
    "subject": "[Pines Winter Ferry] Special to the Pines on December 31st at 3:30PM"
   }
  ],
