@@ -1,6 +1,7 @@
 {
- "updated": "Thu Dec 31, 2026, 1:45 PM EST",
- "runs": [
+ "updated": "Thu Dec 31, 2026, 5:45 PM EST",
+ "runs": [],
+ "history": [
   {
    "date": "2026-12-31",
    "day": "Thu, Dec 31",
@@ -12,7 +13,7 @@
    "provider": "Sayville Ferry",
    "departure_note": null,
    "connection": null,
-   "notes": "Bob McGarity Dec 26: confirmed — special booked for 3:30 PM on New Year's Eve, Sayville to the Pines. Claudia Tropp replied Dec 30: Jim and I may be interested in the 3:30 tomorrow. Eric Sawyer replied Dec 30: 'Can you add Kenny Zarilli and Eric Sawyer to the 3:30 special list?' — both added as Yes riders. Adam Gargani confirmed his guest Ken Zarrilli switched from the 11:30 AM run to this 3:30 PM run. William Wallace replied Dec 30: 'Count me in for this special' — 1 person — added as a Yes rider. Claudia Tropp replied Dec 31: 'Jim Flanagan is confirmed for this special' — Jim Flanagan added as a Yes rider.",
+   "detail": null,
    "riders_yes": [
     "Eric Sawyer",
     "Ken Zarrilli",
@@ -22,11 +23,8 @@
    "riders_maybe": [
     "Claudia Tropp"
    ],
-   "riders_note": "Jim Flanagan is confirmed. Claudia Tropp was a Maybe rider (she and Jim may be interested, Dec 30); her own status was not stated in her Dec 31 post confirming Jim. Ken Zarrilli (Adam Gargani's guest) switched from the 11:30 AM run to this 3:30 PM run.",
-   "subject": "[Pines Winter Ferry] Special to the Pines on December 31st at 3:30PM"
-  }
- ],
- "history": [
+   "riders_note": "Jim Flanagan is confirmed. Claudia Tropp was a Maybe rider (she and Jim may be interested, Dec 30); her own status was not stated in her Dec 31 post confirming Jim. Ken Zarrilli (Adam Gargani's guest) switched from the 11:30 AM run to this 3:30 PM run."
+  },
   {
    "date": "2026-12-31",
    "day": "Thu, Dec 31",
@@ -316,6 +314,6 @@
    "riders_note": null
   }
  ],
- "booked_total": 260,
+ "booked_total": 261,
  "booked_since": "2020-12-24"
 }
