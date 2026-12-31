@@ -1,23 +1,6 @@
 {
- "updated": "Thu Dec 31, 2026, 1:15 PM EST",
+ "updated": "Thu Dec 31, 2026, 1:45 PM EST",
  "runs": [
-  {
-   "date": "2026-12-31",
-   "day": "Thu, Dec 31",
-   "time": "11:30 AM",
-   "route": "Sayville → Pines",
-   "status": "confirmed",
-   "organizer": "Adam Thompson",
-   "departure": "Sayville",
-   "provider": "Sayville Ferry",
-   "departure_note": null,
-   "connection": "LIRR train arriving Sayville at 10:55 AM",
-   "notes": "Adam Thompson Dec 25: going to book a special to the Pines on Dec 31 at 11:30 AM; 3 already confirmed. Calling SFS on Saturday to book. Adam Thompson Dec 29: his 11:30 AM boat meets a train arriving Sayville at 10:55 AM; he invited JC's group to join instead if willing to wait an hour. Adam Thompson confirmed Dec 30: 'We also have one booked at 11:30' — run is now booked/confirmed. Adam Gargani Dec 30: his guest Ken Zarrilli will join the 11:30 AM run. Adam Gargani Dec 30: his guest Ken Zarrilli changed plans and will take the 3:30 PM boat instead — Ken removed from this run's Yes list.",
-   "riders_yes": [],
-   "riders_maybe": [],
-   "riders_note": "Organizer's group is 3 people.",
-   "subject": "[Pines Winter Ferry] 31 Dec 11:30am to pines"
-  },
   {
    "date": "2026-12-31",
    "day": "Thu, Dec 31",
@@ -44,6 +27,22 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-31",
+   "day": "Thu, Dec 31",
+   "time": "11:30 AM",
+   "route": "Sayville → Pines",
+   "status": "confirmed",
+   "organizer": "Adam Thompson",
+   "departure": "Sayville",
+   "provider": "Sayville Ferry",
+   "departure_note": null,
+   "connection": "LIRR train arriving Sayville at 10:55 AM",
+   "detail": null,
+   "riders_yes": [],
+   "riders_maybe": [],
+   "riders_note": "Organizer's group is 3 people."
+  },
   {
    "date": "2026-12-30",
    "day": "Wed, Dec 30",
@@ -317,6 +316,6 @@
    "riders_note": null
   }
  ],
- "booked_total": 259,
+ "booked_total": 260,
  "booked_since": "2020-12-24"
 }
